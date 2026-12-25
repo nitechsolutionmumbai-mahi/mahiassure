@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fractional CTO for founders and boards | MahiAssure</title>
+<meta name="description" content="Fractional CTO Madhu Shukla sets technical direction, governs vendors and builds engineering teams for early-stage, scale-up and regulated companies.">
+<meta name="theme-color" content="#F8FAFC">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fractional CTO for founders and boards | MahiAssure">
+<meta property="og:description" content="A CTO scoped to the stage you are at. See what gets led, reviewed and left for later.">
+<link rel="canonical" href="https://nitechsolutionmumbai-mahi.github.io/mahiassure/fractional-cto.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F172A'/%3E%3Cpath d='M6 24V9l8 11L26 7' fill='none' stroke='%230284C7' stroke-width='4'/%3E%3C/svg%3E">
+<script src="settings.js"></script>
+<style>
+@font-face{font-family:"Plus Jakarta Sans";src:url(fonts/plus-jakarta-sans.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"JetBrains Mono";src:url(fonts/jetbrains-mono.woff2) format("woff2");font-weight:100 800;font-display:swap}
+
+:root{--bg:#F8FAFC;--ink:#0F172A;--acc:#0284C7;--tint:#E3F1F9;--mute:#475569;--line:#CBD5E1;--rail:216px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:32px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}ul,ol{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(2.5rem,4.7vw,4rem);line-height:1.04;font-weight:750;letter-spacing:-.035em}
+h2{font-size:clamp(1.875rem,3.1vw,2.625rem);line-height:1.12;font-weight:720;letter-spacing:-.028em}
+h3{font-size:1.25rem;line-height:1.3;font-weight:700;letter-spacing:-.01em}
+a{color:inherit;text-underline-offset:.25em;text-decoration-color:var(--acc);text-decoration-thickness:2px}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+[hidden]{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:clamp(20px,4vw,40px)}
+.lead{font-size:1.1875rem;color:var(--mute);max-width:56ch;margin-top:20px}
+.btn{display:inline-block;background:var(--acc);color:#fff;font-size:1.1875rem;font-weight:700;line-height:1.3;padding:13px 22px;border:0;border-radius:6px;text-decoration:none;cursor:pointer}
+.btn:hover{background:#0272AD}
+.pill{font:500 .875rem/1.3 "JetBrains Mono",monospace;border-radius:99px;padding:7px 13px;border:1.5px solid var(--acc);background:#fff;display:inline-block;white-space:nowrap}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:10px;z-index:9}
+
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
+.logo{display:flex;gap:10px;align-items:center;font-weight:750;font-size:1.25rem;letter-spacing:-.02em;text-decoration:none}
+.logo svg{width:28px;height:25px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,5vw,72px);padding-block:clamp(28px,4vw,56px) clamp(72px,8vw,112px);align-items:start}
+.hero .btn{margin-top:32px}
+.hero .who{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--mute);max-width:46ch}
+
+/* scope switcher */
+.scope{border:0;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);background:#E2E8F0;border-radius:8px;padding:4px;min-width:0}
+.scope label{position:relative;text-align:center;font-weight:650;line-height:1.25;padding:11px 8px;border-radius:5px;cursor:pointer;display:grid;place-items:center}
+.scope input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.scope label:hover{background:#EEF2F7}
+.scope label:has(:checked){background:var(--ink);color:#fff}
+.scope label:has(:focus-visible){outline:3px solid var(--acc);outline-offset:2px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* system map */
+.map{--g:12px;--h:30px;margin-top:22px}
+.row{display:grid;gap:var(--g);position:relative}
+.row+.row{margin-top:calc(var(--h)*2)}
+.r1{justify-items:center}
+.r3{grid-template-columns:repeat(3,1fr)}
+.r4{grid-template-columns:repeat(4,1fr)}
+.node{position:relative;border-radius:6px;padding:12px 10px;min-height:62px;display:grid;place-content:center;justify-items:center;text-align:center;font-weight:650;line-height:1.25;border:1.5px solid var(--ink);background:#fff;width:100%}
+.r1 .node{width:min(100%,300px)}
+.cto{background:var(--acc);border-color:var(--acc);color:#fff;font-size:1.1875rem;font-weight:700}
+button.node{cursor:pointer}
+.node small{font-size:.875rem;font-weight:500;margin-top:2px}
+.node.lead{background:var(--ink);color:#fff;margin:0;max-width:none;font-size:inherit}
+.node.review{border-color:var(--acc);border-width:2px}
+.node.later{border:1.5px dashed #64748B;background:transparent;color:var(--mute)}
+.node.pill{border-radius:99px;font-size:.8125rem;white-space:normal;min-height:62px;padding:8px 10px}
+.node.pill small{font-family:"Plus Jakarta Sans",sans-serif}
+button.node[aria-pressed=true]{box-shadow:0 0 0 3px var(--bg),0 0 0 6px var(--acc)}
+/* connectors: a stem down, a bus across, a drop to each node */
+.row+.row::before{content:"";position:absolute;left:50%;top:calc(var(--h)*-2);height:var(--h);border-left:2px solid var(--acc);margin-left:-1px}
+.r1+.r1::before{height:calc(var(--h)*2)}
+.r3::after,.r4::after{content:"";position:absolute;top:calc(var(--h)*-1);border-top:2px solid var(--acc)}
+.r3::after{left:calc((100% - 2*var(--g))/6);right:calc((100% - 2*var(--g))/6)}
+.r4::after{left:calc((100% - 3*var(--g))/8);right:calc((100% - 3*var(--g))/8)}
+.r3 .node::before,.r4 .node::before{content:"";position:absolute;left:50%;margin-left:-1px;bottom:calc(100% + 2px);height:calc(var(--h) - 2px);border-left:2px solid var(--acc)}
+.read{margin-top:24px;background:#fff;border-left:4px solid var(--acc);padding:16px 20px;min-height:126px}
+.read p{margin-top:4px;color:var(--mute)}
+.fit{margin-top:14px;color:var(--mute)}
+
+/* docs body */
+.docs{border-top:1px solid var(--line);background:#fff}
+.docs>.wrap{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);gap:clamp(32px,5vw,72px)}
+.toc{position:sticky;top:0;align-self:start;padding-block:72px}
+.toc a{display:block;text-decoration:none;padding:9px 0 9px 16px;border-left:2px solid var(--line);color:var(--mute);line-height:1.35}
+.toc a:hover{color:var(--ink)}
+.toc a[aria-current]{border-color:var(--acc);color:var(--ink);font-weight:700}
+.sec{padding-block:clamp(60px,6vw,80px)}
+.sec+.sec{border-top:1px solid var(--line)}
+
+/* matrix */
+.mx{margin-top:32px;display:grid;gap:18px}
+.mx .scope{max-width:660px}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1rem;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:18px 16px;border-top:1px solid var(--line)}
+thead th{border-top:0;font-weight:700;padding-block:12px;border-bottom:2px solid var(--ink)}
+tbody th{padding-left:0;font-weight:700;font-size:1.0625rem}
+tbody th span{display:block;font-weight:400;font-size:.9375rem;color:var(--mute);margin-top:8px}
+td li+li{margin-top:10px}
+td{color:var(--mute)}
+.sel{background:var(--tint);color:var(--ink)}
+thead .sel{background:var(--ink);color:#fff}
+
+/* capabilities */
+.caps{margin-top:32px}
+.caps>div{display:grid;grid-template-columns:200px 1fr;gap:8px 32px;padding:22px 0;border-top:1px solid var(--line);align-items:start}
+.caps dd{max-width:62ch}
+
+/* founders & boards */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px}
+.pair li{padding:14px 0;border-top:1px solid var(--line)}
+.pair h3{margin-bottom:14px}
+.pair b{font-weight:700;display:block}
+.adr{margin-top:48px;background:var(--bg);border:1px solid var(--line);padding:clamp(20px,3vw,32px)}
+.adr figcaption{color:var(--mute);margin-bottom:18px;max-width:64ch}
+.adr dl{margin-top:16px}
+.adr dl div{display:grid;grid-template-columns:150px 1fr;gap:4px 24px;padding:11px 0;border-top:1px solid var(--line)}
+.adr dt{font-weight:700}
+
+/* form */
+form{margin-top:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px;max-width:760px}
+.full{grid-column:1/-1}
+form label{display:block;font-weight:650;margin-bottom:6px;line-height:1.3}
+input,select,textarea{width:100%;border:1.5px solid #64748B;border-radius:6px;background:#fff;padding:11px 12px;min-height:50px}
+textarea{min-height:110px;resize:vertical;display:block}
+[aria-invalid=true]{border:2px solid #B91C1C}
+.err{color:#B91C1C;font-size:.9375rem;margin-top:5px}
+.fine{color:var(--mute);font-size:.9375rem}
+
+/* sticky consultation bar */
+.stick{position:fixed;inset:auto 0 0;background:var(--ink);color:#fff;z-index:5;transform:translateY(100%);visibility:hidden;transition:transform .2s,visibility .2s}
+.stick.on{transform:none;visibility:visible}
+.stick .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:12px;padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+.stick b{font-weight:700}.stick span{color:#CBD5E1}
+.stick .btn{padding:10px 18px;white-space:nowrap}
+.stick :focus-visible{outline-color:#fff}
+footer{background:#fff;border-top:1px solid var(--line);padding-block:32px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;align-items:center;justify-content:space-between;color:var(--mute)}
+footer .logo{color:var(--ink)}
+
+@media (max-width:1040px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .docs>.wrap{grid-template-columns:minmax(0,1fr)}
+  .toc{display:none}
+}
+@media (max-width:720px){
+  .scope label{padding:10px 4px;font-size:.9375rem}
+  .r4{grid-template-columns:1fr 1fr}
+  .r4::after{left:calc((100% - var(--g))/4);right:calc((100% - var(--g))/4)}
+  .r4 .node:nth-child(n+3)::before{display:none}
+  .r3 .node{font-size:.9375rem;padding-inline:4px}
+  th[data-s]:not(.sel),td:not(.sel){display:none}
+  .corner{display:none}
+  table,tbody,tr,tbody th,td{display:block}
+  thead{display:none}
+  tbody th{border:0;padding:22px 0 12px}
+  td{border:0;padding:16px}
+  .pair,form,.caps>div,.adr dl div{grid-template-columns:minmax(0,1fr)}
+  .stick span{display:none}
+}
+@media (max-width:420px){.stick .btn{font-size:1.1875rem;padding-inline:14px}.stick .wrap{gap:10px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.stick{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="logo" href="index.html"><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 26V5l11 15L30 3" fill="none" stroke="#0284C7" stroke-width="5"/></svg>MahiAssure</a>
+  <a href="index.html#services">All services</a>
+</div></header>
+
+<main id="main">
+<div class="wrap hero">
+  <div>
+    <h1>A CTO scoped to the stage you are at</h1>
+    <p class="lead">I set technical direction, hold vendors to account and build your engineering team, for the part of the month you need it.</p>
+    <a class="btn" id="heroCta" href="#consultation">Request a consultation</a>
+    <p class="who">I’m Madhu Shukla, founder of MahiAssure. Pick your stage to see what I lead, what I review and what can wait.</p>
+  </div>
+  <div>
+    <fieldset class="scope" data-g="a"></fieldset>
+    <p class="fit" id="fit"></p>
+    <div class="map" id="map">
+      <div class="row r1"><div class="node">Founders and board</div></div>
+      <div class="row r1"><div class="node cto">Fractional CTO</div></div>
+      <div class="row r3"></div>
+      <div class="row r4"></div>
+    </div>
+    <div class="read" aria-live="polite"><h3 id="rt"></h3><p id="rd"></p></div>
+  </div>
+</div>
+
+<div class="docs"><div class="wrap">
+  <nav class="toc" aria-label="On this page">
+    <a href="#deliverables">Deliverables matrix</a>
+    <a href="#capabilities">Capabilities</a>
+    <a href="#founders-boards">Founders and boards</a>
+    <a href="#consultation">Consultation</a>
+  </nav>
+  <div>
+    <section class="sec" id="deliverables">
+      <h2>What lands on your desk</h2>
+      <p class="lead">Three areas of work at three stages. Each has a test you can use to decide whether I have done the job.</p>
+      <div class="mx"><fieldset class="scope" data-g="b"></fieldset><table id="mx"></table></div>
+    </section>
+
+    <section class="sec" id="capabilities">
+      <h2>Where the work goes deep</h2>
+      <dl class="caps">
+        <div><dt><span class="pill">ERP Modernization</span></dt><dd>Decide whether to repair, upgrade or replace. Then map processes, clean the data, test with real users and go live with a fallback.</dd></div>
+        <div><dt><span class="pill">Cloud FinOps</span></dt><dd>Put an owner against every cloud bill, remove what nobody uses, and set budgets that raise a flag before the invoice does.</dd></div>
+        <div><dt><span class="pill">Security &amp; Compliance</span></dt><dd>Close the likeliest ways in first. For regulated systems, add validation, audit trails and access reviews that hold up at inspection.</dd></div>
+        <div><dt><span class="pill">AI Readiness</span></dt><dd>Check data quality, access and risk before buying tools. Pilot one use case with a measure of success, then expand it or stop.</dd></div>
+      </dl>
+    </section>
+
+    <section class="sec" id="founders-boards">
+      <h2>How I Work With Founders &amp; Boards</h2>
+      <p class="lead">Founders need decisions made quickly. Boards need to see that they were made well. I write things down so one piece of work serves both.</p>
+      <div class="pair">
+        <div><h3>With founders</h3><ul>
+          <li><b>A weekly working session</b>We clear open decisions, blocked projects and vendor issues.</li>
+          <li><b>Plain answers, with the trade-off</b>You hear what I recommend, what it costs and what we give up.</li>
+          <li><b>Disagreement in private, early</b>If I think a plan will fail, I say so before the money is spent.</li>
+          <li><b>A planned handover</b>When you are ready for a full-time CTO, I help you hire and brief them.</li></ul></div>
+        <div><h3>With boards</h3><ul>
+          <li><b>A short paper before the meeting</b>Progress, spending, top risks and the decisions I need from you.</li>
+          <li><b>Risk in business terms</b>What could stop operations, how likely it is and what it takes to reduce it.</li>
+          <li><b>Bad news first</b>Slipped dates and overspend go at the top of the paper.</li>
+          <li><b>Room for direct questions</b>Directors can ask me anything without going through management.</li></ul></div>
+      </div>
+      <figure class="adr">
+        <figcaption>Every major decision gets a one-page record like this one. The example is illustrative and not from a client.</figcaption>
+        <h3>Replace the ERP, or repair it?</h3>
+        <dl>
+          <div><dt>Context</dt><dd>Month-end takes too long because stock and finance figures are reconciled by hand.</dd></div>
+          <div><dt>Options</dt><dd>Repair the current setup, upgrade it, or move to a new system.</dd></div>
+          <div><dt>Decision</dt><dd>Repair first. Most of the delay comes from master data and unused features.</dd></div>
+          <div><dt>Trade-off</dt><dd>Reporting stays basic for now. A replacement is still likely later.</dd></div>
+          <div><dt>Review when</dt><dd>A second site opens, or month-end has not improved after two quarters.</dd></div>
+        </dl>
+      </figure>
+    </section>
+
+    <section class="sec" id="consultation">
+      <h2>Request a consultation</h2>
+      <p class="lead">Tell me what you are trying to decide. I will reply by email to arrange a first conversation.</p>
+      <form id="form" novalidate>
+        <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+        <div><label for="company">Company</label><input id="company" name="company" autocomplete="organization" required></div>
+        <div><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="stage">Stage</label><select id="stage" name="stage"></select></div>
+        <div class="full"><label for="message">What are you trying to decide? (optional)</label><textarea id="message" name="message"></textarea></div>
+        <p class="full fine">Your details are used only to reply to this request.<span id="mail"></span></p>
+        <div class="full"><button class="btn" id="send">Request a consultation</button></div>
+        <p class="full" id="status" role="status" style="font-weight:650" hidden></p>
+      </form>
+    </section>
+  </div>
+</div></div>
+</main>
+<footer><div class="wrap"><a class="logo" href="#main"><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 26V5l11 15L30 3" fill="none" stroke="#0284C7" stroke-width="5"/></svg>MahiAssure</a><span>© <span id="yr">2026</span> MahiAssure</span></div></footer>
+
+<aside class="stick" id="stick" aria-label="Consultation"><div class="wrap">
+  <p><b id="sn"></b> <span id="sf"></span></p><a class="btn" href="#consultation">Request a consultation</a>
+</div></aside>
+
+<script>
+(function(){
+const $=id=>document.getElementById(id),S=window.SITE,L='lead',R='review',N='later';
+/* ---------- content: edit wording here ---------- */
+const SC=[['Early-Stage','You have a product to ship and nobody senior to own the technical calls.'],
+['Scale-Up','Growth has outrun your systems, your spending controls or your team.'],
+['Regulated Enterprise','Auditors or a regulator expect evidence of how systems are run.']];
+/* node: [name, isCapability, [state, text] for each stage] */
+const NODES=[
+['Roadmap',0,[L,'A 90-day plan built around your next milestone, with a clear list of what to leave out.'],[L,'A two-quarter roadmap that matches engineering capacity to commercial targets.'],[L,'A 12-month roadmap that puts compliance dates and business priorities on one page.']],
+['Vendors',0,[L,'I read the contract before you sign, and make sure you own the code, data and accounts.'],[L,'Your main vendors get scorecards, regular reviews and firm renewal terms.'],[L,'Critical suppliers are risk-assessed, audited on schedule and held to service levels.']],
+['Hiring',0,[L,'I define your first engineering role, test candidates and oversee any agency until they join.'],[L,'I design the team structure, set the hiring order and run the technical interviews.'],[R,'I check that team design separates duties and that critical systems have cover.']],
+['ERP Modernization',1,[N,'Accounting software is usually enough at this stage. I will tell you what should trigger a change.'],[L,'I lead the choice between repairing and replacing, then run it through to go-live.'],[L,'I lead delivery with validation, change control and data migration checks built in.']],
+['Cloud FinOps',1,[R,'I check that your cloud setup is simple, tagged and capped before costs grow.'],[L,'I give every cloud bill an owner, cut waste and set budget alerts.'],[R,'I review spending alongside data location, resilience and recovery requirements.']],
+['Security & Compliance',1,[R,'I check the basics: sign-in security, backups, access and customer data.'],[R,'I review controls against what your larger customers ask for in due diligence.'],[L,'I lead validation, audit trails, access reviews and preparation for inspections.']],
+['AI Readiness',1,[R,'I separate AI features your customers would pay for from the ones that only demo well.'],[R,'I pick one process to pilot, with a measure of success agreed first.'],[R,'I review data use, human oversight and records before any tool touches regulated work.']]];
+const MX=[
+['Roadmap alignment','Done when every item names the business goal it serves.',
+ ['90-day build plan tied to your next milestone','Build, buy or wait list','Architecture sized for the users you have'],
+ ['Two-quarter roadmap with capacity and budget','Order of work for ERP and platform changes','Technical debt register with costs'],
+ ['12-month roadmap mapped to compliance dates','Validation and change-control plan','Risk and investment view for the board']],
+['Vendor governance','Done when every contract has an owner, a renewal date and a way out.',
+ ['Contract review before you sign','Written ownership of code, data and accounts','List of subscriptions and renewals'],
+ ['Scorecards and quarterly vendor reviews','Cloud and licence cost review','Renegotiation plan for your largest contracts'],
+ ['Supplier risk assessments and audit schedule','Service level, data and exit clauses','Third-party access reviews']],
+['Engineering hiring','Done when each role has a scorecard and a plan for the first 90 days.',
+ ['Definition of your first engineering role','Practical exercise and technical interview','Oversight of agencies until the hire joins'],
+ ['Team structure and hiring order','Interview panel and scorecards','Onboarding for engineering managers'],
+ ['Team design with separated duties','Role descriptions and training records','Cover plan for critical systems']]];
+const WORD={lead:'I lead',review:'I review',later:'Can wait'};
+/* ------------------------------------------------ */
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let sc=1,nd=0;
+document.querySelectorAll('.scope').forEach(f=>{
+  f.append(el('legend','vh','Company stage'));
+  SC.forEach((s,i)=>{const l=el('label'),n=el('input');n.type='radio';n.name='scope-'+f.dataset.g;n.value=i;n.onchange=()=>{sc=i;draw()};l.append(n,el('span','',s[0]));f.append(l)})});
+SC.forEach(s=>$('stage').append(el('option','',s[0])));
+const btns=NODES.map((n,i)=>{const b=el('button');b.type='button';b.append(el('span','',n[0]),el('small'));b.onclick=()=>{nd=i;draw()};
+  document.querySelector(n[1]?'.r4':'.r3').append(b);return b});
+/* matrix */
+const T=$('mx'),h=el('tr'),th=el('thead'),tb=el('tbody');h.append(el('td','corner'));
+T.append(Object.assign(el('caption','vh'),{textContent:'Deliverables by area and company stage'}));
+SC.forEach((s,i)=>{const c=el('th','',s[0]);c.scope='col';c.dataset.s=i;h.append(c)});th.append(h);
+h.firstChild.style.cssText='border-top:0;border-bottom:2px solid var(--ink)';
+MX.forEach(m=>{const r=el('tr'),a=el('th','',m[0]);a.scope='row';a.append(el('span','',m[1]));r.append(a);
+  m.slice(2).forEach((d,i)=>{const c=el('td');c.dataset.s=i;const u=el('ul');d.forEach(x=>u.append(el('li','',x)));c.append(u);r.append(c)});tb.append(r)});
+T.append(th,tb);
+function draw(){
+  document.querySelectorAll('.scope input').forEach(n=>n.checked=+n.value===sc);
+  $('fit').textContent=$('sf').textContent=SC[sc][1];$('sn').textContent=SC[sc][0];
+  NODES.forEach((n,i)=>{const st=n[2+sc][0];btns[i].className='node '+st+(n[1]?' pill':'');btns[i].lastChild.textContent=WORD[st];btns[i].setAttribute('aria-pressed',i===nd)});
+  const [st,tx]=NODES[nd][2+sc];$('rt').textContent=NODES[nd][0]+': '+WORD[st].replace(/^C/,'c');$('rd').textContent=tx;
+  T.querySelectorAll('[data-s]').forEach(c=>c.classList.toggle('sel',+c.dataset.s===sc));
+  $('stage').selectedIndex=sc;
+}
+draw();
+$('stage').onchange=e=>{sc=e.target.selectedIndex;draw()};
+
+/* sticky bar: on once the first button has gone, off while the form is in view */
+let past=false,form=false;const bar=()=>$('stick').classList.toggle('on',past&&!form);
+new IntersectionObserver(([e])=>{past=!e.isIntersecting&&e.boundingClientRect.top<0;bar()}).observe($('heroCta'));
+new IntersectionObserver(([e])=>{form=e.isIntersecting||e.boundingClientRect.top<0;bar()},{rootMargin:'0px 0px -25% 0px'}).observe($('consultation'));
+/* contents rail */
+const links=[...document.querySelectorAll('.toc a')],secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+const spy=()=>{let k=0;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.35)k=i});
+  if(scrollY+innerHeight>document.documentElement.scrollHeight-4)k=secs.length-1;
+  links.forEach((a,i)=>i===k?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'))};
+addEventListener('scroll',spy,{passive:true});spy();
+
+/* form */
+$('yr').textContent=new Date().getFullYear();
+if(S.email){const a=el('a','',S.email);a.href='mailto:'+S.email;$('mail').append(' Prefer email? Write to ',a,'.')}
+const say=t=>{$('status').hidden=false;$('status').textContent=t};
+const msg={name:'Enter your name.',company:'Enter your company name.',email:'Enter an email address like name@company.com.'};
+const check=n=>{const ok=n.checkValidity()&&n.value.trim()!=='';let e=$(n.id+'-e');n.setAttribute('aria-invalid',!ok);
+  if(!ok&&!e){e=el('p','err',msg[n.id]);e.id=n.id+'-e';n.after(e);n.setAttribute('aria-describedby',e.id)}
+  if(ok&&e){e.remove();n.removeAttribute('aria-describedby')}return ok};
+const req=['name','company','email'].map($);
+req.forEach(n=>n.oninput=()=>{if(n.getAttribute('aria-invalid')==='true')check(n)});
+$('form').onsubmit=async e=>{e.preventDefault();
+  const bad=req.filter(n=>!check(n));if(bad.length){bad[0].focus();return}
+  const d=Object.fromEntries(new FormData(e.target));
+  if(S.formEndpoint){$('send').disabled=true;say('Sending your request.');
+    try{const r=await fetch(S.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;
+      $('form').reset();draw();say('Request received. I will reply by email to arrange a conversation.')}
+    catch(_){say('Your request was not sent. Check your connection and try again'+(S.email?', or email '+S.email:'')+'.')}
+    $('send').disabled=false}
+  else if(S.email){location.href='mailto:'+S.email+'?subject='+encodeURIComponent('Consultation request from '+d.company)+'&body='+encodeURIComponent(['Name: '+d.name,'Company: '+d.company,'Email: '+d.email,'Stage: '+d.stage,'',d.message].join('\n'));
+    say('Your email app should open with the request written. Press send there to finish.')}
+  else say('This form is not connected yet, so nothing was sent. Site owner: add an email or form address in the site settings.')};
+})();
+</script>
+</body></html>

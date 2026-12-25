@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MahiAssure | Fractional CTO and end-to-end IT services</title>
+<meta name="description" content="Fractional CTO and IT services for pharma, manufacturing and growing businesses: infrastructure, ERP, cybersecurity, IT audit and computer system validation.">
+<meta name="theme-color" content="#0B5750">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MahiAssure | Fractional CTO and end-to-end IT services">
+<meta property="og:description" content="Senior IT leadership and the team to deliver it, without a full-time CTO.">
+<link rel="canonical" href="https://nitechsolutionmumbai-mahi.github.io/mahiassure/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B5750'/%3E%3Cpath d='M6 24V9l8 11L26 7' fill='none' stroke='%23F6C61A' stroke-width='4'/%3E%3C/svg%3E">
+
+<script src="settings.js"></script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"MahiAssure",
+"description":"Fractional CTO and end-to-end IT services for pharma, manufacturing and growing businesses.",
+"founder":{"@type":"Person","name":"Madhu Shukla"},
+"knowsAbout":["Fractional CTO","IT infrastructure","ERP implementation","Cybersecurity","Computer system validation","IT audit","Digital forensics"]}
+</script>
+
+<style>
+@font-face{font-family:"Anek Latin";src:url(fonts/anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap}
+
+:root{
+  --green:#0B5750; --green-deep:#073E39; --ink:#0E2723; --mute:#48605B;
+  --yellow:#F6C61A; --mist:#E3EDEA; --line:#B9CCC7; --white:#fff;
+  --red:#B5261B; --amber:#805000;
+  --wrap:1180px; --gut:clamp(20px,4vw,40px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 1.125rem/1.55 "Anek Latin",system-ui,sans-serif;color:var(--ink);background:var(--white)}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3{text-wrap:balance}
+h1{font-size:clamp(2.7rem,5.6vw,4.7rem);font-weight:700;font-stretch:84%;line-height:.98;letter-spacing:-.015em}
+h2{font-size:clamp(2.1rem,4vw,3.25rem);font-weight:700;font-stretch:84%;line-height:1.03;letter-spacing:-.01em}
+h3{font-size:1.375rem;font-weight:650;line-height:1.25}
+a{color:inherit;text-underline-offset:.2em}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gut)}
+.band{padding-block:clamp(72px,9vw,120px)}
+.lead{font-size:1.25rem;line-height:1.5;color:var(--mute);max-width:60ch;margin-top:20px}
+.btn{display:inline-block;border:0;background:var(--yellow);color:var(--ink);font-weight:650;padding:14px 24px 12px;text-decoration:none;cursor:pointer;border-radius:3px;line-height:1.3}
+.btn:hover{background:#FFD94A}
+.skip{position:absolute;left:-999px;top:0;background:var(--yellow);padding:12px 18px;z-index:20}
+.skip:focus{left:0}
+
+/* header */
+.top{position:sticky;top:0;z-index:10;background:var(--green);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.5rem;text-decoration:none;font-stretch:90%;margin-right:auto;line-height:1}
+.logo svg{width:32px;height:28px;flex:none}
+.logo span{padding-top:4px}
+.nav{display:flex;gap:26px}
+.nav a{text-decoration:none;font-size:1.0625rem;padding-block:8px}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.top .btn{padding:10px 18px 8px}
+.menu{display:none}
+
+/* hero */
+.hero{background:var(--green);color:#fff;padding-block:clamp(40px,6vw,76px) clamp(64px,8vw,104px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(36px,5vw,72px);align-items:start}
+.hero .lead{color:#D5E7E3}
+.acts{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:32px}
+.serves{margin-top:44px;padding-top:20px;border-top:1px solid #4A8780;color:#D5E7E3;max-width:52ch}
+
+/* self-check sheet */
+.sheet{background:#fff;color:var(--ink);border-top:8px solid var(--yellow);padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;min-height:510px}
+.sheet h2{font-size:1.625rem;font-stretch:90%;letter-spacing:0;line-height:1.15}
+.sheet .note{color:var(--mute);font-size:1rem;margin-top:4px}
+.bar{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:20px 0 10px}
+.bar i{height:6px;background:var(--mist)}
+.bar i.on{background:var(--green)}
+.count{font-size:1rem;color:var(--mute)}
+.q{font-size:1.4375rem;line-height:1.28;font-weight:600;min-height:3.84em;margin-top:4px;text-wrap:pretty}
+.ans{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.ans button{background:#fff;border:2px solid var(--green);border-radius:3px;padding:11px 8px 9px;font-weight:650;cursor:pointer}
+.ans button:hover{background:var(--green);color:#fff}
+.txt{background:none;border:0;padding:8px 0;text-decoration:underline;text-underline-offset:.2em;cursor:pointer;color:var(--ink)}
+.obs{margin-top:16px;border-top:1px solid var(--line)}
+.obs li{display:grid;grid-template-columns:5.6em 1fr;gap:12px;padding:9px 0 7px;border-bottom:1px solid var(--mist);font-size:1.0625rem;line-height:1.35}
+.obs b{font-weight:650}
+.obs p{color:var(--mute);margin-top:2px}
+.sev-Critical{color:var(--red)} .sev-Major{color:var(--amber)} .sev-Minor,.sev-Verify{color:var(--mute)}
+.empty{color:var(--mute);padding:12px 0;font-size:1.0625rem}
+.done{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;margin-top:20px}
+[hidden]{display:none!important}
+
+/* who */
+.rows{margin-top:44px;border-top:2px solid var(--ink)}
+.rows li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:8px 40px;padding:26px 0 24px;border-bottom:1px solid var(--line)}
+.rows .take{font-weight:550}
+
+/* cto */
+.cto{background:var(--mist)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,88px)}
+.rhythm>div{padding:22px 0;border-top:1px solid #9DB8B2}
+.rhythm>div:first-child{border-top:0;padding-top:0}
+.rhythm dt{font-size:1.75rem;font-weight:700;font-stretch:86%;line-height:1.1;color:var(--green)}
+.rhythm dd{margin-top:6px;max-width:58ch}
+.tbl{overflow-x:auto;margin-top:64px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:720px;line-height:1.4}
+caption{text-align:left;font-size:1.375rem;font-weight:650;padding:24px 22px 12px}
+th,td{text-align:left;vertical-align:top;padding:15px 22px 13px;border-top:1px solid var(--mist)}
+thead th,thead td{font-weight:650;border-top:0}
+tbody th{font-weight:400;color:var(--mute);width:19%}
+.us{background:var(--green);color:#fff;border-color:#2B7068;width:31%}
+
+/* services */
+.svc{margin-top:44px;border-top:2px solid var(--ink)}
+.svc details{border-bottom:1px solid var(--line)}
+.svc summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 28px;align-items:center;gap:20px;padding:19px 0 15px;font-size:clamp(1.5rem,2.6vw,2rem);font-weight:650;font-stretch:88%;line-height:1.12}
+.svc summary::-webkit-details-marker{display:none}
+.svc summary:hover{color:var(--green)}
+.svc summary::after,.faq summary::after{content:"";width:20px;height:20px;justify-self:end;background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat,linear-gradient(currentColor,currentColor) center/3px 100% no-repeat}
+.svc details[open] summary::after,.faq details[open] summary::after{background:linear-gradient(currentColor,currentColor) center/100% 3px no-repeat}
+.svc .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:20px 64px;padding:4px 48px 32px 0}
+.svc .in p{max-width:58ch}
+.get{border-left:4px solid var(--yellow);padding-left:20px}
+.get b{font-weight:650}
+.get li{margin-top:4px}
+
+/* validation */
+.val{background:var(--green-deep);color:#fff}
+.val .lead{color:#C9DED9}
+.head2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 64px;align-items:end}
+.head2 .lead{margin:0}
+.vee{position:relative;margin-top:60px;display:grid;grid-template-columns:repeat(14,1fr);row-gap:22px}
+.vee li{padding:16px 18px 14px;background:var(--green);line-height:1.35;position:relative;z-index:1;font-size:1.0625rem}
+.vee b{display:block;font-weight:650;font-size:1.25rem}
+.v1{grid-area:1/1/2/5}.v2{grid-area:2/2/3/6}.v3{grid-area:3/3/4/7}
+.v4{grid-area:4/6/5/10}
+.v5{grid-area:3/9/4/13}.v6{grid-area:2/10/3/14}.v7{grid-area:1/11/2/15}
+.vee .v5,.vee .v6,.vee .v7{background:#fff;color:var(--ink)}
+.vee .v4{background:var(--yellow);color:var(--ink)}
+.vee .link{background:none;padding:0;align-self:center;display:flex;align-items:center;gap:12px;color:#C9DED9;font-size:1rem;white-space:nowrap}
+.vee .l3::after{display:none}
+.link::before,.link::after{content:"";flex:1;border-top:2px dashed #5F9089}
+.l1{grid-area:1/5/2/11}.l2{grid-area:2/6/3/10}.l3{grid-area:3/7/4/9}
+.refs{margin-top:52px;padding-top:22px;border-top:1px solid #3A6F68;max-width:86ch;color:#C9DED9}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:48px;counter-reset:s}
+.steps li{counter-increment:s;border-top:6px solid var(--green);padding-top:16px}
+.steps li::before{content:counter(s);font-size:2.5rem;font-weight:700;font-stretch:84%;line-height:1;color:var(--green)}
+.steps h3{margin:6px 0 6px}
+.models{margin-top:72px}
+.models dl{margin-top:20px;border-top:2px solid var(--ink)}
+.models dl div{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,10fr);gap:4px 40px;padding:18px 0 15px;border-bottom:1px solid var(--line)}
+.models dt{font-weight:650;font-size:1.25rem}
+
+/* founder + faq */
+.founder{background:var(--yellow)}
+.founder .two{align-items:start}
+.founder .copy p+p{margin-top:16px}
+.founder .copy{font-size:1.25rem;line-height:1.5;max-width:60ch}
+.faq{border-top:2px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr 24px;gap:16px;align-items:center;padding:17px 0 14px;font-weight:650;font-size:1.25rem;line-height:1.3}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{width:16px;height:16px}
+.faq p{padding:0 40px 20px 0;max-width:64ch}
+
+/* contact */
+.contact{background:var(--green);color:#fff}
+.contact .lead{color:#D5E7E3}
+.direct{margin-top:32px}
+.direct li{padding:10px 0;border-top:1px solid #4A8780}
+.direct a{font-size:1.25rem;font-weight:600}
+form{background:#fff;color:var(--ink);padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+form .full{grid-column:1/-1}
+label{display:block;font-weight:600;line-height:1.3;margin-bottom:5px}
+label small{font-weight:400;font-size:1rem;color:var(--mute)}
+input,select,textarea{width:100%;border:1.5px solid #6F8A84;border-radius:3px;padding:11px 12px 9px;background:#fff;min-height:48px}
+textarea{min-height:112px;resize:vertical;display:block}
+[aria-invalid=true]{border-color:var(--red);border-width:2px}
+.err{color:var(--red);font-size:1rem;margin-top:4px;line-height:1.3}
+.att{background:var(--mist);padding:12px 16px 10px;display:flex;justify-content:space-between;gap:16px;align-items:center}
+.status{font-weight:600}
+.fine{font-size:1rem;color:var(--mute);line-height:1.45}
+
+footer{background:var(--green-deep);color:#C9DED9;padding-block:36px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 36px;align-items:center}
+footer .logo{color:#fff}
+footer .txt{color:inherit}
+dialog{border:0;padding:32px;max-width:620px;color:var(--ink)}
+dialog::backdrop{background:rgba(7,62,57,.75)}
+dialog h2{font-size:1.75rem}
+dialog p{margin-top:14px}
+dialog .btn{margin-top:22px}
+
+@media (max-width:1020px){
+  .menu{display:block;background:none;border:2px solid #6FA39C;border-radius:3px;color:#fff;padding:8px 14px 6px;cursor:pointer;font-weight:600;line-height:1.3}
+  .top .wrap{gap:12px}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--green-deep);flex-direction:column;gap:0;padding:8px var(--gut) 16px}
+  .nav.open{display:flex}
+  .nav a{padding:13px 0 11px;border-bottom:1px solid #2B625B;font-size:1.25rem}
+  .hero .wrap,.two,.head2{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:1fr 1fr}
+  .rows li{grid-template-columns:1fr 1fr}
+  .rows h3{grid-column:1/-1}
+}
+@media (max-width:820px){
+  .vee{display:block;border-left:4px solid var(--yellow);padding-left:20px}
+  .vee li{margin-bottom:12px}
+  .vee .link{display:none}
+}
+@media (max-width:620px){
+  .rows li,.svc .in,.models dl div,form,.steps{grid-template-columns:minmax(0,1fr)}
+  .svc .in{padding-right:0}
+  .top .btn{padding:9px 12px 7px;font-size:1rem}
+  .logo{font-size:1.25rem;gap:8px}.logo svg{width:26px}
+  .menu{padding:7px 10px 5px;font-size:1rem}
+  .q{font-size:1.3rem}
+  .sheet{min-height:0}
+  th,td{padding-inline:14px}
+  table{min-width:640px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#main" aria-label="MahiAssure, top of page">
+      <svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 26V5l11 15L30 3" fill="none" stroke="#F6C61A" stroke-width="5"/></svg>
+      <span>MahiAssure</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#fcto">Fractional CTO</a>
+      <a href="#services">Services</a>
+      <a href="#validation">Pharma compliance</a>
+      <a href="#start">How we work</a>
+      <a href="#questions">Questions</a>
+    </nav>
+    <a class="btn" href="#contact">Request a call</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Senior IT leadership, without hiring a full-time CTO</h1>
+      <p class="lead">MahiAssure gives you a fractional CTO who owns your IT decisions, and the team to carry them out: infrastructure, ERP, cybersecurity, audits and pharma compliance.</p>
+      <div class="acts">
+        <a class="btn" href="#contact">Request a call</a>
+        <a href="#services">See what we take on</a>
+      </div>
+      <p class="serves">For pharma and API manufacturers, other manufacturing companies, and growing businesses with no IT head, in India and overseas.</p>
+    </div>
+
+    <div class="sheet" id="check" role="group" aria-labelledby="checkT">
+      <h2 id="checkT">Where would an IT auditor stop you?</h2>
+      <p class="note">Eight questions. Your answers stay on this page unless you send them to us.</p>
+      <noscript><p class="q">Turn on JavaScript to use the self-check, or ask us to go through it with you on a call.</p></noscript>
+      <div id="run" hidden>
+        <div class="bar" aria-hidden="true"></div>
+        <div aria-live="polite"><p class="count" id="qn"></p><p class="q" id="qt"></p></div>
+        <div class="ans">
+          <button type="button" data-a="yes">Yes</button>
+          <button type="button" data-a="unsure">Not sure</button>
+          <button type="button" data-a="no">No</button>
+        </div>
+        <button class="txt" type="button" id="back">Previous question</button>
+      </div>
+      <p class="q" id="sum" tabindex="-1" hidden style="min-height:0;margin-top:20px"></p>
+      <ul class="obs" id="obs"></ul>
+      <div class="done" id="done" hidden>
+        <button class="btn" type="button" id="attach">Discuss these on a call</button>
+        <button class="txt" type="button" id="again">Start again</button>
+      </div>
+      <p class="fine" id="disc" hidden style="margin-top:14px">This is a quick self-check. A full IT audit looks at the evidence behind each answer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="who">
+  <div class="wrap">
+    <h2>Who we work with</h2>
+    <ul class="rows">
+      <li><h3>Pharma and API manufacturers</h3>
+        <p>Inspectors ask about audit trails, access rights and validation, and the answers sit with three different vendors.</p>
+        <p class="take">We bring IT and compliance under one owner, so systems are validated, documented and ready to show.</p></li>
+      <li><h3>Other manufacturing companies</h3>
+        <p>The plant and the office run on different numbers, and month-end depends on whoever keeps the Excel file.</p>
+        <p class="take">We implement or repair the ERP, connect the sites and make one set of figures reliable.</p></li>
+      <li><h3>Businesses without an IT head</h3>
+        <p>The owner or finance head approves IT spending on a vendor’s word, and finds out about risks after they happen.</p>
+        <p class="take">We become your IT department: direction, budget, vendors, support and security.</p></li>
+      <li><h3>Overseas companies</h3>
+        <p>You need experienced IT leadership or project delivery, and a local senior hire is slow and expensive.</p>
+        <p class="take">We work remotely to an agreed scope, with overlapping hours and written reporting.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band cto" id="fcto">
+  <div class="wrap">
+    <div class="two">
+      <div>
+        <h2>What a fractional CTO does for you</h2>
+        <p class="lead">You get a senior technology head for the part of the month you need one. They sit on your side of the table: setting direction, questioning quotes and answering to management for the results.</p>
+        <p style="margin-top:20px"><a href="fractional-cto.html">See what a fractional CTO handles at your stage</a></p>
+      </div>
+      <dl class="rhythm">
+        <div><dt>Every week</dt><dd>Reviews open projects, incidents and vendor commitments, and clears whatever is stuck.</dd></div>
+        <div><dt>Every month</dt><dd>Gives management a short written report: risks, spending against budget, progress and decisions needed.</dd></div>
+        <div><dt>Every quarter</dt><dd>Updates the IT roadmap and budget with you, so spending follows business priorities.</dd></div>
+        <div><dt>When it matters</dt><dd>Joins audits, vendor negotiations, major go-lives and security incidents as your IT head.</dd></div>
+      </dl>
+    </div>
+    <div class="tbl" tabindex="0" role="region" aria-label="Comparison of options">
+      <table>
+        <caption>Three ways to get IT leadership</caption>
+        <thead><tr><td></td><th scope="col" class="us">MahiAssure</th><th scope="col">Full-time CTO</th><th scope="col">IT vendor</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Sets direction</th><td class="us">Yes, agreed with your management</td><td>Yes</td><td>Usually within what they sell</td></tr>
+          <tr><th scope="row">Delivers the work</th><td class="us">Yes, with our team and your vendors</td><td>Needs a team or vendors</td><td>Their own product or service</td></tr>
+          <tr><th scope="row">Cost</th><td class="us">A share of a CTO’s time, sized to your need</td><td>Senior salary all year</td><td>Per product or contract</td></tr>
+          <tr><th scope="row">Best when</th><td class="us">You need judgement and delivery, but not a full-time executive</td><td>Technology is your product, or your IT team is large</td><td>You know exactly what to buy</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>Services, from the server room to the audit room</h2>
+    <p class="lead">Take one service as a project, or hand over the whole IT function.</p>
+    <div class="svc">
+      <details name="svc" open><summary>IT infrastructure</summary><div class="in">
+        <p>Networks, servers, cloud, Microsoft 365, backup and disaster recovery across offices and plants. We design it, build it, document it and keep it running.</p>
+        <div class="get"><b>You receive</b><ul><li>Current network and asset documentation</li><li>Backups with restore tests on record</li><li>Monitoring and a recovery plan</li></ul></div></div></details>
+      <details name="svc"><summary>IT sourcing</summary><div class="in">
+        <p>Hardware, software, licences and service contracts. We write the requirement, compare bids on equal terms and negotiate, so you buy what you need and know why.</p>
+        <div class="get"><b>You receive</b><ul><li>A written requirement</li><li>A like-for-like vendor comparison</li><li>A contract and renewal calendar</li></ul></div></div></details>
+      <details name="svc"><summary>IT projects</summary><div class="in">
+        <p>New sites, migrations, integrations and automation. One person runs the plan, the vendors and the risks, and tells you early when something slips.</p>
+        <div class="get"><b>You receive</b><ul><li>A plan with owners and dates</li><li>Regular status and risk reports</li><li>Handover documents and user training</li></ul></div></div></details>
+      <details name="svc"><summary>ERP implementation and consulting</summary><div class="in">
+        <p>Selection, process mapping, configuration, data migration, testing, go-live and support. We also step into ERP projects that have stalled and get them moving.</p>
+        <div class="get"><b>You receive</b><ul><li>Fit-gap analysis against your processes</li><li>Tested, reconciled master and opening data</li><li>User acceptance sign-off and go-live support</li></ul></div></div></details>
+      <details name="svc"><summary>Cybersecurity implementation</summary><div class="in">
+        <p>Practical protection in the right order: sign-in security, endpoints, email, firewalls, patching and staff awareness, then the policies that hold it together.</p>
+        <div class="get"><b>You receive</b><ul><li>A ranked list of risks and fixes</li><li>Controls set up and tested</li><li>Policies and an incident response plan</li></ul></div></div></details>
+      <details name="svc"><summary>Pharma compliance and system validation</summary><div class="in">
+        <p>Computer system validation for lab, production, quality and ERP systems, with data integrity assessment and remediation. <a href="#validation">See how validation works</a>.</p>
+        <div class="get"><b>You receive</b><ul><li>Validation plan and risk assessment</li><li>IQ, OQ and PQ protocols and reports</li><li>Traceability matrix and supporting SOPs</li></ul></div></div></details>
+      <details name="svc"><summary>IT audit</summary><div class="in">
+        <p>An evidence-based review of your infrastructure, access, licences, backups, vendors and IT procedures. Findings come graded by severity, each with a recommended fix.</p>
+        <div class="get"><b>You receive</b><ul><li>A graded findings report</li><li>An action plan with owners</li><li>A walkthrough with management</li></ul></div></div></details>
+      <details name="svc"><summary>Forensics and remediation</summary><div class="in">
+        <p>When data has been leaked, deleted or tampered with, we preserve the evidence, establish what happened, and close the gap that allowed it.</p>
+        <div class="get"><b>You receive</b><ul><li>Preserved evidence with a custody record</li><li>A timeline and root cause</li><li>Remediation, verified after the fix</li></ul></div></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="band val" id="validation">
+  <div class="wrap">
+    <div class="head2">
+      <h2>Validation that stands up when the inspector asks</h2>
+      <p class="lead">Every requirement and specification is proven by its own test. We keep that link intact from the first user requirement to the final report.</p>
+    </div>
+    <ol class="vee">
+      <li class="v1"><b>User requirements</b>What the system must do for you</li>
+      <li class="link l1" aria-hidden="true">proven by</li>
+      <li class="v2"><b>Functional specification</b>How the system will do it</li>
+      <li class="link l2" aria-hidden="true">proven by</li>
+      <li class="v3"><b>Design and configuration</b>How it is set up</li>
+      <li class="link l3" aria-hidden="true"></li>
+      <li class="v4"><b>Build and configure</b>Under change control</li>
+      <li class="v5"><b>Installation (IQ)</b>Installed as designed</li>
+      <li class="v6"><b>Operation (OQ)</b>Functions work as specified</li>
+      <li class="v7"><b>Performance (PQ)</b>Works in your daily process</li>
+    </ol>
+    <p class="refs">We work to the references your inspectors use: 21 CFR Part 11, EU GMP Annex 11, GAMP 5, ICH Q7, Schedule M and ALCOA+ data integrity principles.</p>
+  </div>
+</section>
+
+<section class="band" id="start">
+  <div class="wrap">
+    <h2>How an engagement starts</h2>
+    <ol class="steps">
+      <li><h3>Call</h3><p>Thirty minutes on what is bothering you. If we are the wrong fit, we say so.</p></li>
+      <li><h3>Assess</h3><p>We review your systems, contracts and risks, and speak to the people who use them.</p></li>
+      <li><h3>Plan</h3><p>You get written findings, priorities, a budget and a clear scope to approve.</p></li>
+      <li><h3>Run</h3><p>We do the work and report on it. Your documents and passwords stay yours throughout.</p></li>
+    </ol>
+    <div class="models">
+      <h3>Choose how much you hand over</h3>
+      <dl>
+        <div><dt>Fractional CTO</dt><dd>Leadership only. We direct your existing IT staff and vendors, on a monthly arrangement.</dd></div>
+        <div><dt>Complete IT department</dt><dd>Leadership plus day-to-day infrastructure, support, security and vendor management, on a monthly arrangement.</dd></div>
+        <div><dt>Single project</dt><dd>One defined outcome, such as an ERP go-live, a validation or an IT audit, with an agreed scope and price.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="band founder" id="founder">
+  <div class="wrap two">
+    <h2>Founded by Madhu Shukla</h2>
+    <!-- FOUNDER BIO: add Madhu's background, qualifications, photo and LinkedIn link here. -->
+    <div class="copy">
+      <p>Madhu Shukla started MahiAssure for companies that are sold plenty of IT but rarely have anyone senior on their own side.</p>
+      <p>The second half of our name is the job: when a director, an auditor or a customer asks whether your systems can be trusted, you should have an answer and the evidence for it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="questions">
+  <div class="wrap two">
+    <h2>Questions we would ask too</h2>
+    <div class="faq">
+      <details><summary>What does it cost?</summary><p>It depends on how much time you need and what we take over. After the first call you get a written quote with the scope spelled out, before you commit to anything.</p></details>
+      <details><summary>We already have an IT person. Does this replace them?</summary><p>No. Most in-house IT people are busy keeping things running. We give them direction, support and someone senior to escalate to.</p></details>
+      <details><summary>Will you work with our current vendors?</summary><p>Yes. We start with the vendors and contracts you have, hold them to what they promised, and recommend a change only when there is a reason.</p></details>
+      <details><summary>Can you help before an inspection or customer audit?</summary><p>Yes. We review your computerised systems against the likely questions, fix what can be fixed in time, and document a plan for the rest.</p></details>
+      <details><summary>How do you handle confidential information?</summary><p>We are glad to sign a non-disclosure agreement before you share anything sensitive. Access is limited to what the work needs and removed when it ends.</p></details>
+      <details><summary>What happens if we stop working together?</summary><p>You keep everything: documentation, credentials, licences and configurations. We hand over to your team or your next provider.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2>Tell us what is keeping your IT from working</h2>
+      <p class="lead">A few lines are enough. We will reply to arrange a 30-minute call, with no charge and no obligation.</p>
+      <ul class="direct" id="direct"></ul>
+    </div>
+    <form id="form" novalidate>
+      <div><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required></div>
+      <div><label for="company">Company</label><input id="company" name="company" autocomplete="organization" required></div>
+      <div><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="phone">Phone <small>(optional)</small></label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+      <div class="full"><label for="need">What do you need?</label>
+        <select id="need" name="need"><option>Fractional CTO</option><option>Complete IT department</option><option>IT infrastructure</option><option>IT sourcing</option><option>IT project</option><option>ERP implementation or consulting</option><option>Cybersecurity</option><option>Pharma compliance or validation</option><option>IT audit</option><option>Forensics or incident help</option><option>Not sure yet</option></select></div>
+      <div class="full"><label for="message">What is happening now? <small>(optional)</small></label><textarea id="message" name="message"></textarea></div>
+      <div class="full att" id="att" hidden><span id="attT"></span><button class="txt" type="button" id="detach">Remove</button></div>
+      <p class="full fine">We use these details only to reply to your enquiry. <button class="txt" type="button" data-privacy style="padding:0;color:inherit">Privacy</button></p>
+      <div class="full"><button class="btn" type="submit" id="send">Request a call</button></div>
+      <p class="full status" id="status" role="status" hidden></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#main"><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M3 26V5l11 15L30 3" fill="none" stroke="#F6C61A" stroke-width="5"/></svg><span>MahiAssure</span></a>
+    <button class="txt" type="button" data-privacy>Privacy</button>
+    <span>© <span id="yr">2026</span> MahiAssure</span>
+  </div>
+</footer>
+
+<dialog id="privacy" aria-labelledby="pT">
+  <h2 id="pT">Privacy</h2>
+  <p>When you send the enquiry form, we receive the name, company, email, phone and message you enter, plus your self-check results if you attach them. We use them to reply to you and discuss your enquiry. We do not sell them.</p>
+  <p>The self-check runs in your browser. Nothing is sent unless you attach it to an enquiry.</p>
+  <p>To see, correct or delete what we hold, contact us and we will act on it.</p>
+  <button class="btn" type="button" id="pClose">Close</button>
+</dialog>
+
+<script>
+(function(){
+const S=window.SITE,$=id=>document.getElementById(id);
+$('yr').textContent=new Date().getFullYear();
+
+/* menu */
+const mb=document.querySelector('.menu'),nav=$('nav');
+const setMenu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+mb.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.onclick=e=>{if(e.target.closest('a'))setMenu(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);mb.focus()}});
+
+/* self-check: question, severity, observation, first step */
+const Q=[
+['Have you restored a backup in the last six months to prove it works?','Critical','Backups not proven','Restore one critical system this month and record the result.'],
+['Do email and remote access need a second sign-in step?','Critical','Passwords alone protect access','Turn on multi-factor sign-in, starting with administrators.'],
+['Are a leaver’s accounts switched off on their last working day?','Major','Leavers may keep access','Compare active accounts with the current HR list.'],
+['Is one senior person accountable for IT decisions and budget?','Major','No clear owner for IT','Name one owner, in-house or fractional.'],
+['Could you show an auditor who changed a critical record, when and why?','Major','Audit trail gaps','List critical systems and check whether audit trails are on and reviewed.'],
+['If your systems went down tonight, is there a written plan to follow?','Major','No written recovery plan','Write one page: who to call, what to restore first, how to work meanwhile.'],
+['Do your month-end figures come out of the ERP without rework in Excel?','Minor','Reports rely on manual rework','Trace one report back and find where the data breaks.'],
+['Do you have a current list of every device, licence and renewal date?','Minor','Assets and renewals not tracked','Start with licences and contracts due in the next 90 days.']];
+const ord={Critical:0,Major:1,Minor:2,Verify:3};
+let A=[],attached='';
+const bar=document.querySelector('.bar');bar.innerHTML='<i></i>'.repeat(Q.length);
+const found=()=>A.map((a,i)=>a==='yes'?null:{sev:a==='no'?Q[i][1]:'Verify',t:Q[i][2],fix:Q[i][3]}).filter(Boolean);
+const plural=(n,w)=>n+' '+w+(n===1?'':'s');
+function draw(){
+  const end=A.length===Q.length,F=found();
+  $('run').hidden=end;$('sum').hidden=$('done').hidden=$('disc').hidden=!end;
+  [...bar.children].forEach((b,i)=>b.className=i<A.length?'on':'');
+  if(!end){$('qn').textContent='Question '+(A.length+1)+' of '+Q.length;$('qt').textContent=Q[A.length][0];$('back').style.visibility=A.length?'visible':'hidden'}
+  else{
+    F.sort((a,b)=>ord[a.sev]-ord[b.sev]);
+    const v=F.filter(f=>f.sev==='Verify').length,g=F.length-v,p=[];
+    if(g)p.push(plural(g,'gap')+' to fix');if(v)p.push(plural(v,'answer')+' to verify');
+    $('sum').textContent=F.length?p.join(' and '):'No gaps in your answers. An audit would confirm the evidence behind them.';
+  }
+  const o=$('obs');o.replaceChildren();
+  if(!F.length&&!end){const l=document.createElement('p');l.className='empty';l.textContent=A.length?'No observations so far.':'Observations are written here as you answer.';const li=document.createElement('li');li.style.display='block';li.append(l);o.append(li)}
+  F.forEach(f=>{const li=document.createElement('li'),b=document.createElement('b'),d=document.createElement('div');
+    b.className='sev-'+f.sev;b.textContent=f.sev;d.textContent=f.t;
+    if(end){d.style.fontWeight=600;const p=document.createElement('p');p.style.fontWeight=400;p.textContent=f.fix;d.append(p)}
+    li.append(b,d);o.append(li)});
+  if(end)$('sum').focus({preventScroll:true});
+}
+document.querySelector('.ans').onclick=e=>{const a=e.target.dataset.a;if(a){A.push(a);draw()}};
+$('back').onclick=()=>{A.pop();draw();if(!A.length)document.querySelector('.ans button').focus()};
+$('again').onclick=()=>{A=[];draw();document.querySelector('.ans button').focus()};
+$('attach').onclick=()=>{
+  const F=found();attached=F.length?F.map(f=>f.sev+': '+f.t).join('\n'):'No gaps reported';
+  $('attT').textContent='Self-check attached: '+(F.length?plural(F.length,'observation'):'no gaps');
+  $('att').hidden=false;$('contact').scrollIntoView();$('name').focus({preventScroll:true})};
+$('detach').onclick=()=>{attached='';$('att').hidden=true;$('message').focus()};
+draw();
+
+/* direct contact, shown only when filled in */
+[[S.email,'mailto:'+S.email,S.email],[S.phone,'tel:'+S.phone.replace(/[^+\d]/g,''),S.phone],[S.whatsapp,'https://wa.me/'+S.whatsapp,'Message us on WhatsApp'],[S.linkedin,S.linkedin,'MahiAssure on LinkedIn']]
+.forEach(([v,h,t])=>{if(!v)return;const li=document.createElement('li'),a=document.createElement('a');a.href=h;a.textContent=t;li.append(a);$('direct').append(li)});
+$('direct').hidden=!$('direct').children.length;
+
+/* form */
+const f=$('form'),say=t=>{$('status').hidden=false;$('status').textContent=t};
+const msg={name:'Enter your name.',company:'Enter your company name.',email:'Enter an email address like name@company.com.'};
+function check(el){
+  const ok=el.checkValidity()&&el.value.trim()!=='';let e=$(el.id+'-e');
+  el.setAttribute('aria-invalid',!ok);
+  if(!ok&&!e){e=document.createElement('p');e.id=el.id+'-e';e.className='err';e.textContent=msg[el.id];el.after(e);el.setAttribute('aria-describedby',e.id)}
+  if(ok&&e){e.remove();el.removeAttribute('aria-describedby')}
+  return ok}
+const req=['name','company','email'].map($);
+req.forEach(el=>el.addEventListener('input',()=>{if(el.getAttribute('aria-invalid')==='true')check(el)}));
+f.onsubmit=async e=>{
+  e.preventDefault();
+  const bad=req.filter(el=>!check(el));if(bad.length){bad[0].focus();return}
+  const d=Object.fromEntries(new FormData(f));if(attached)d.selfCheck=attached;
+  if(S.formEndpoint){
+    $('send').disabled=true;say('Sending your request.');
+    try{const r=await fetch(S.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)});
+      if(!r.ok)throw 0;f.reset();attached='';$('att').hidden=true;say('Request received. We will reply by email to arrange the call.')}
+    catch(_){say('Your request was not sent. Check your connection and try again'+(S.email?', or email '+S.email:'')+'.')}
+    $('send').disabled=false;
+  }else if(S.email){
+    const body=['Name: '+d.name,'Company: '+d.company,'Email: '+d.email,'Phone: '+(d.phone||'not given'),'Need: '+d.need,'',d.message,attached?'\nSelf-check:\n'+attached:''].join('\n');
+    location.href='mailto:'+S.email+'?subject='+encodeURIComponent('Call request from '+d.company)+'&body='+encodeURIComponent(body);
+    say('Your email app should open with the request written. Press send there to finish.');
+  }else say('This form is not connected yet, so nothing was sent. Site owner: add an email or form address in the site settings.');
+};
+
+/* privacy */
+document.querySelectorAll('[data-privacy]').forEach(b=>b.onclick=()=>$('privacy').showModal());
+$('pClose').onclick=()=>$('privacy').close();
+})();
+</script>
+</body>
+</html>
